@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>HESAP</title>
+    <link rel="stylesheet" href="hsp.css">
+</head>
+<body>
+
+    <h2>KBÜ Not Hesaplama</h2>
+    
+    <label>Vize Notu (%40):</label><br>
+    <input type="number" id="vize" min="0" max="100"><br>
+
+    <label>Final Notu (%60):</label><br>
+    <input type="number" id="final" min="0" max="100"><br>
+
+    <button onclick="hesapla()">Hesapla</button>
+
+    <div id="sonuc"></div>
+
+    <script src="hsp.js"></script>
+</body>
+</html>
